@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Own Page</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="Pgstyle.css">
+    
+</head>
+<body>
+
+    <section id="profile">
+        <div class="profile-container" data-aos="fade-down">
+            <img src="/img/selph.jpg" alt="Profile" class="profile-img">
+            <h1 style="letter-spacing: 0.1rem;">IBRAHIM AHMED</h1>
+            <p style="color: #94a3b8; font-size: 0.8rem; margin-bottom: 1rem;">Junior Data Analyst  | SQL • Excel • Python • Power BI</p>
+            <p style="color: #bdd1ec; font-size: 0.9rem;"><a href="/cv.pdf" target="_blank" style="color: #bdd1ec; text-decoration: underline;">Download CV</a></p>
+
+            <div class="links-list">
+                <a href="https://github.com/ibrahembo" target="_blank" class="glass-item">GitHub <i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/ibrahim-ahmed-b81962457" target="_blank" class="glass-item">LinkedIn <i class="fab fa-linkedin"></i></a>
+                <a href="https://wa.me/966547658959" target="_blank" class="glass-item">WhatsApp <i class="fab fa-whatsapp"></i></a>
+                <a href="mailto:ibrahembot@gmail.com" target="_blank" class="glass-item">Email <i class="fa-regular fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills-section">
+        <div class="skills-container">
+            <h2 class="section-title">Technical Skills</h2>
+            
+            <div class="skill-box">
+                <div class="skill-header">
+                    <span>Microsoft Excel</span>
+                    <span>88%</span>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-bar" data-width="88%" style="background: #22d3ee;"></div>
+                </div>
+            </div>
+
+            <div class="skill-box">
+                <div class="skill-header">
+                    <span>SQL</span>
+                    <span>37%</span>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-bar" data-width="37%" style="background: #22d3ee;"></div>
+                </div>
+            </div>
+
+            <div class="skill-box">
+                <div class="skill-header">
+                    <span>Python</span>
+                    <span>63%</span>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-bar" data-width="63%" style="background: #22d3ee;"></div>
+                </div>
+            </div>
+
+              <div class="skill-box">
+                <div class="skill-header">
+                    <span>Power BI</span>
+                    <span>56%</span>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-bar" data-width="56%" style="background: #22d3ee;"></div>
+                </div>
+            </div>
+
+
+              <div class="skill-box">
+                <div class="skill-header">
+                    <span>Git & GitHub</span>
+                    
+                    <span>61%</span>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-bar" data-width="61%" style="background: #22d3ee;"></div>
+                </div>
+            </div>
+        </div>
+        <footer>© 2026 Ibrahim Ahmed</footer>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const bars = entry.target.querySelectorAll('.progress-bar');
+                    bars.forEach(bar => {
+                        bar.style.width = bar.getAttribute('data-width');
+                    });
+                }
+            });
+        }, { threshold: 0.3 });
+
+        observer.observe(document.querySelector('#skills-section'));
+    </script>
+</body>
+</html>
